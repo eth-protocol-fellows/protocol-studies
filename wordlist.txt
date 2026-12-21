@@ -8,6 +8,7 @@ accesslistAddress
 accessliststorage
 accesslistStorageKeys
 ACD
+ACDC
 ACL
 addons
 Adi
@@ -78,6 +79,7 @@ bigcup
 bilinear
 bilinearity
 BIP
+bitfield
 bitlist
 Bitlists
 bitrate
@@ -97,6 +99,7 @@ bloXroute
 bloXroute's
 BLS
 bn
+Bogota
 Bogotá
 boltdb
 Boneh
@@ -215,6 +218,7 @@ decrementation
 decrementing
 decrypted
 decrypts
+deduplicates
 DeFi
 Degatchi
 DELEGATECALL
@@ -237,6 +241,7 @@ Devops
 devp
 Devs
 DEX
+DFI
 DHT
 Diffie
 DigiCash
@@ -307,6 +312,8 @@ EPFsg
 Ephemery
 EPS
 epubs
+equivocator
+equivocators
 Erb
 ERC
 ERCs
@@ -405,6 +412,7 @@ ghost
 Gilles
 GlaDOS
 Glamsterdam
+Gloas
 Goerli
 Golang
 Goldwasser
@@ -433,8 +441,10 @@ hardcoded
 hardfork
 HashedStorages
 Havel
+Hegotá
 Herc's
 hevm
+Heze
 HMAC
 hoc
 HOL
@@ -453,6 +463,8 @@ ics
 IETF
 iframe
 ify
+IL
+ILs
 Imandra
 img
 impera
@@ -831,6 +843,7 @@ serialize
 serializer
 Serokell
 sexualized
+SFI
 SG
 SHA
 Shacham
@@ -959,6 +972,7 @@ underbrace
 underflow
 underflows
 underpriced
+unextended
 Unformatted
 unguessable
 unhandled
