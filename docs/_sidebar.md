@@ -51,6 +51,7 @@
   - [Scaling](/wiki/research/scaling/scaling.md)
     - [Core Changes](/wiki/research/scaling/core-changes/core-changes.md)
     - [EIP-4844](/wiki/research/scaling/core-changes/eip-4844.md)
+    - [EIP-7623](/wiki/research/scaling/core-changes/eip-7623.md)
   - [MEV](/wiki/research/PBS/mev.md)
     - [MEV-boost](/wiki/research/PBS/mev-boost.md)
   - [PBS](/wiki/research/PBS/pbs.md)
